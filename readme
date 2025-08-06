@@ -1,0 +1,14 @@
+# Before (Broken):
+# Typo in CSS (box-shdow)
+# Improperly closed HTML tags (<h2>)
+# Hard-coded, not reusable
+# No responsiveness or interactivity
+
+
+#  After (Fixed & Refactored):
+# Cleaned and validated HTML/CSS
+# Hover effects and responsiveness
+
+# JavaScript-based reusable component: Card(title, price, features)
+# Alert on button click to simulate action
+# Modular design for adding more plans dynamically
